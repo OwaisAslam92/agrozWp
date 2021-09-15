@@ -1,0 +1,69 @@
+h1 {
+  font-size: 5.625em;
+  @media (max-width: 992px) {
+    font-size: 2.75em;
+  }
+}
+
+h2 {
+  font-size: 3.5em;
+  @media (max-width: 992px) {
+    font-size: 2.2em !important;
+  }
+  @media (max-width: 767px) {
+    font-size: 1.9em !important;
+  }
+}
+
+h3 {
+  font-size: em(32);
+  @media (max-width: 992px) {
+    font-size: 1.5em !important;
+  }
+}
+
+h4 {
+  font-size: em(24);
+  @media (max-width: 767px) {
+    font-size: em(18) !important;
+  }
+}
+
+p {
+  font-size: 1em;
+  margin-bottom: 1.125em;
+  @media (max-width: 767px) {
+    font-size: em(14);
+  }
+}
+
+.outline-text {
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px $lightGrey;
+  font-size: em(180);
+  text-transform: capitalize;
+  @media (max-width: 922px) {
+    font-size: 8em;
+  }
+  @media (max-width: 767px) {
+    font-size: 7em;
+  }
+}
+
+.fw-medium {
+  font-weight: 500;
+}
+
+.outline-heading {
+  height: 15em;
+  .marquee {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+  }
+  .marquee div {
+    display: block;
+    position: absolute;
+  }
+}

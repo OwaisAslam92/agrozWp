@@ -1,0 +1,127 @@
+.contact-us-section {
+  padding: em(61) 0;
+  position: relative;
+  &:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: $lightGreen;
+    width: 100%;
+    height: 80%;
+    z-index: -1;
+    clip-path: polygon(46% 0, 100% 0, 100% 84%, 50% 100%, 0 84%, 0 0);
+  }
+  .sec-head {
+    margin-bottom: 3.85em;
+  }
+}
+.contact-form-wrapper {
+  box-shadow: -3px -2px 26px 3px #c4c4c4;
+  background: white;
+  border-radius: 5px;
+}
+
+.contact-form-container {
+  padding: em(36) em(88);
+}
+.contactus-form {
+  textarea {
+    resize: none;
+    @media (max-width: 767px) {
+     border-radius: 13px !important;
+    }
+  }
+  .form-control {
+    padding-left: 1.5em;
+    &::placeholder {
+      font-weight: 600;
+      text-transform: capitalize;
+    }
+  }
+}
+
+.findout-map {
+  padding: em(60) em(20);
+  height: 32em;
+}
+
+.address-wrapper {
+  display: flex;
+  justify-content: center;
+  .address-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 47em;
+    align-items: flex-start;
+    margin: 5em 0;
+    @media (max-width: 767px) {
+      margin: 2em 0;
+    }
+  }
+  .address-icon {
+    width: 1.5em;
+    height: auto;
+  }
+}
+
+.add-txt {
+  text-align: center;
+  padding-top: 0.6em;
+  p {
+    margin: 0;
+    font-weight: normal;
+    font-size: 1.5em;
+    line-height: 1;
+  }
+}
+.agroz-box {
+  display: flex;
+  justify-content: center;
+}
+.agroz-container {
+  width: 40em;
+  display: flex;
+  justify-content: space-between;
+  @media (max-width: 767px) {
+    width: 100%;
+    flex-flow: column;
+    flex-wrap: wrap;
+  }
+}
+
+.agroz-group-wrapper {
+  display: flex;
+  justify-content: center;
+}
+.agroz-group-item {
+  display: flex;
+  align-items: center;
+  .agroz-icons-wrapper {
+    display: flex;
+    &.social-agroz {
+      .agroz-icons {
+        &:first-child {
+          margin-right: 0.5em;
+        }
+      }
+    }
+  }
+}
+.agroz-icons {
+  width: 4em;
+  a {
+    display: block;
+    width: 3.5em;
+  }
+}
+.agroz-group-text {
+  padding-left: 0.5em;
+  p {
+    margin: 0;
+    font-size: 1.5em;
+    font-weight: 400;
+  }
+}

@@ -1,0 +1,42 @@
+.web-form {
+  label {
+    font-size: em(35);
+    font-weight: 900;
+    margin-bottom: 0.01em;
+    @media (max-width: 767px) {
+      font-size: 1.5em;
+    }
+  }
+  .form-group {
+    margin-bottom: em(45);
+  }
+  .form-control {
+    border-radius: 50px;
+    background: $lightGrey;
+    border: 1px solid $grey;
+    padding: 0.9rem 0.75rem;
+    font-size: 1.25em;
+    color: $black;
+    &:focus {
+      box-shadow: 0 0 0 0.2rem rgb(34, 167, 29 / 65%);
+    }
+  }
+  .form-check-label {
+    font-size: em(22);
+    font-weight: 600;
+  }
+  .form-check {
+    display: flex;
+    align-items: center;
+    .form-check-input {
+      width: em(40);
+      height: em(40);
+      position: relative;
+      margin-top: 0;
+      margin-right: em(24);
+    }
+  }
+  .button{
+      color: $white;
+  }
+}

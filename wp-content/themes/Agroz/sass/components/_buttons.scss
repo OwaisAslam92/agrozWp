@@ -1,0 +1,116 @@
+button {
+    -webkit-appearance: button;
+    width: auto;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+    outline: 0;
+    background: 0 0;
+    border-radius: 0;
+    cursor: pointer;
+    &:focus {
+        outline: none;
+    }
+}
+
+.large-btn {
+    min-width: em(187);
+    min-height: em(66);
+}
+
+.curve-btn{
+    font-size: em(19);
+    background: $secondaryColor;
+    min-width: 12.5em;
+    width: 14.5em;
+    border-radius: 50px;
+    padding: .825em 0.625em;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    z-index: 2;
+    overflow: hidden;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    &::before {
+        transition: 0.2s;
+        display: inline-block;
+        content: "";
+        position: absolute;
+        width: 0;
+        box-sizing: border-box;
+        z-index: 1;
+        left: 0;
+        right: 0;
+        top: 50%;
+        height: 0;
+        width: 100%;
+        border-radius: 50px;
+    }
+    &:hover {
+        &::before {
+            background: $brightgreen;
+            width: 100%;
+            height: 100%;
+            left: 0;
+            right: 0;
+            top: 0;
+            z-index: -1;
+        }
+    }
+}
+
+.line-btn{
+    background: $white;
+    color:$darkBlack;
+    border: 1px solid $darkBlack;
+    min-width: 17em;
+}
+
+// add all buttons css here
+.rounded-btn {
+    width: em(60);
+    height: em(60);
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    &::before {
+        transition: all 0.5s ease;
+        display: inline-block;
+        content: "";
+        position: absolute;
+        border-radius: 100%;
+        width: 0;
+        box-sizing: border-box;
+        z-index: 1;
+        left: 50%;
+        top: 50%;
+        height: 0;
+    }
+    &:hover {
+        &::before {
+            background: $darkgreen;
+            width: 100%;
+            height: 100%;
+            left: 0;
+            top: 0;
+        }
+        .icon-img {
+            transform: rotateZ(0);
+        }
+    }
+    .icon-img {
+        transform: rotateZ( -45deg);
+        transition: all 0.5s ease;
+        z-index: 2;
+    }
+    &.r-small-btn {
+        width: em(50);
+        height: em(50);
+    }
+}
