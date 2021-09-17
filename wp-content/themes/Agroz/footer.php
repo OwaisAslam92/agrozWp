@@ -1,5 +1,5 @@
 <?php 
-    get_template_part( 'template-parts/header/site-footer' ); 
+    get_template_part( 'template-parts/footer/site-footer' ); 
 ?>
 
 
