@@ -205,7 +205,7 @@
 </head>
 
 <body>
-<?php wp_body_open(); ?>
 <?php 
+    wp_body_open();
     get_template_part( 'template-parts/header/site-header' ); 
 ?>

@@ -2,13 +2,13 @@
 
 /**
 * Template Name: Homepage
-*
-* @package TheTechnologyDive
-* @subpackage Agroz
-* @since Agroz 1.0
 */
-
-
 get_header();
-
+?>
+<main>
+<?php 
+    get_template_part('template-parts/homepage/main-banner'); 
+?>
+</main>
+<?php
 get_footer();

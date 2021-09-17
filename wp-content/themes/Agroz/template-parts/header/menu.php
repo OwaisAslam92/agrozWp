@@ -1,15 +1,19 @@
+<?php
+    $menu_name = 'primary';
+    $locations = get_nav_menu_locations();
+    $menu = wp_get_nav_menu_object( $locations[ $menu_name ] );
+    $menuitems = wp_get_nav_menu_items( $menu->term_id, array( 'order' => 'DESC' ) );
+?>
 <nav class="navigation">
-        <div class="navigation-wrapper">
-            <ul class="nav-list">
-                <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
-                <li class="nav-item"><a class="nav-link disabled" style="color: grey;">About Us</a></li>
-                <li class="nav-item"><a class="nav-link disabled" style="color: grey;">Careers</a></li>
-                <li class="nav-item"><a class="nav-link disabled" style="color: grey;">Partners</a></li>
-                <li class="nav-item"><a href="/agritech.php" class="nav-link">Agritech</a></li>
-                <li class="nav-item"><a class="nav-link disabled" style="color: grey;">Investors</a></li>
-                <li class="nav-item"><a class="nav-link disabled" style="color: grey;">Our Green</a></li>
-                <li class="nav-item"><a class="nav-link disabled" style="color: grey;">The hub</a></li>
-                <li class="nav-item"><a href="/contact-us.php" class="nav-link">Contact Us</a></li>
-            </ul>
-        </div>
-    </nav>
+    <div class="navigation-wrapper">
+        <ul class="nav-list">
+            <?php 
+                $menuHtml = '';
+                foreach ($menuitems as $menu) {
+                    $menuHtml.='<li class="nav-item"><a href="'.$menu->url.'" class="'.implode(' ',$menu->classes).'" '.$menu->attr_title.'>'.$menu->title.'</a></li>';
+                }
+                echo $menuHtml;
+            ?>
+        </ul>
+    </div>
+</nav>

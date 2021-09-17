@@ -14,7 +14,7 @@ if ( ! function_exists( 'agroz_setup' ) ) {
 	 * runs before the init hook. The init hook is too late for some features, such
 	 * as indicating support for post thumbnails.
 	 *
-	 * @since Twenty Twenty-One 1.0
+	 * @since Agroz 1.0
 	 *
 	 * @return void
 	 */
@@ -91,3 +91,5 @@ if ( ! function_exists( 'agroz_setup' ) ) {
 	}
 }
 add_action( 'after_setup_theme', 'agroz_setup' );
+// include Option page
+include(dirname(__FILE__) . '\includes\option-page.php');
