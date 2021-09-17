@@ -1,0 +1,45 @@
+@keyframes rotateMouse {
+    0% {
+        transform: rotateZ(0)
+    }
+    10% {
+        transform: rotateZ(10deg)
+    }
+    20% {
+        transform: rotateZ(-10deg)
+    }
+    30% {
+        transform: rotateZ(0)
+    }
+    100% {
+        transform: rotateZ(0)
+    }
+}
+
+@-webkit-keyframes rotateMouse {
+    0% {
+        transform: rotateZ(0)
+    }
+    10% {
+        transform: rotateZ(10deg)
+    }
+    20% {
+        transform: rotateZ(-10deg)
+    }
+    30% {
+        transform: rotateZ(0)
+    }
+    100% {
+        transform: rotateZ(0)
+    }
+}
+
+
+//------------------------------------------------ Wave Animation ------------------------------------------------//
+
+
+
+//Rotate
+@-moz-keyframes spin { 100% { -moz-transform: rotate(360deg); } }
+@-webkit-keyframes spin { 100% { -webkit-transform: rotate(360deg); } }
+@keyframes spin { 100% { -webkit-transform: rotate(360deg); transform:rotate(360deg); } }
