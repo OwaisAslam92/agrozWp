@@ -22,57 +22,6 @@
 <link href="<?php echo get_template_directory_uri(); ?>/assets/css/custom.min.css" rel="stylesheet" type="text/css">
 
 <style>
-    .loader-first {
-        position: fixed;
-        left: 0;
-        top: 0;
-        width: 100%;
-        height: 100%;
-        z-index: 9999;
-        background: #fff;
-        display: flex;
-        justify-content: center;
-        text-align: center;
-    }
-    .loader-first div{
-        width: 19em;
-    display: flex;
-    justify-content: center;
-    flex-flow: column;
-    }
-
-    .loader-first p{
-        margin-top: 1em;
-        font-size: 1.4em;
-        line-height: 28px;
-    }
-    .alert-warnning {
-        position: fixed;
-        top: 0;
-        left: 0;
-        z-index: 999999;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-        height: 100%;
-        font-size: 20px;
-        text-transform: uppercase;
-        text-align: center;
-        line-height: 1.5em;
-        font-weight: 700;
-        color: #fff;
-        background: #000;
-        overflow: hidden;
-    }
-    .alert-warnning p {
-        position: absolute;
-        left: 50%;
-        top: 50%;
-        font-size: 18px;
-        transform: translate(-50%, -50%);
-    }
-
         .testimonail-slider {
             padding: 0 40px;
             margin-bottom: 100px;
@@ -178,8 +127,92 @@
             margin-right: 1.625em;
         }
 
-        @media (max-width: 767px) {
+        .js-happiness .swiper-button-next, .js-happiness .swiper-button-prev {
+            background-color: #f5e8c5;
+        }
+        .happness-body {
+            position: relative;
+            overflow: hidden;
+            background-color: #fff4d9;
+            padding: 6em 0 10em 0;
+        }
+        .happiness-salad-card .salad-wrapper .salad-img {
+            height: 28em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: auto;
+        }
 
+        .happiness-header .sec-head {
+            background: #49b749;
+            color: #fff;
+        }
+        .veggie--icon {
+            position: absolute;
+        }
+
+        .v-icon1 {
+            top: -40px;
+            left: 0;
+        }
+
+        .v-icon2 {
+            top: -40px;
+            left: 26em;
+        }
+
+        .v-icon3 {
+            top: -40px;
+            right: 36em;
+        }
+
+        .v-icon4 {
+            top: -40px;
+            right: 0;
+        }
+
+        .v-icon5 {
+            bottom: -40px;
+            right: 0;
+        }
+
+        .v-icon6 {
+            bottom: -40px;
+            right: 36em;
+        }
+
+        .v-icon7 {
+            bottom: -40px;
+            left: 35em;
+        }
+
+        .v-icon8 {
+            bottom: -80px;
+            left: 15em;
+        }
+
+        .v-icon9 {
+            bottom: 150px;
+            left: 0;
+        }
+
+        .banner-sponser-list .banner-sponser-item {
+            width: auto;
+        }
+
+        .news-select-wrap {
+            width: 100%;
+            margin: 0;
+        }
+
+        @media (max-width: 1199px) {
+            .veggie--icon {
+                display: none;
+            }
+        }
+        @media (max-width: 767px) {
+            
             .products-section:after {
                 display: none;
             }
