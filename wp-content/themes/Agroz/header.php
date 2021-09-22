@@ -35,7 +35,7 @@
             top: 0;
             background-color: #e9e9e7;
             width: 40px;
-            background-image: url(assets/svg/arrow-next.svg);
+            background-image: url(/agrozWp/wp-content/themes/agroz/assets/svg/arrow-next.svg);
         }
 
         .testimonail-slider .swiper-button-next {
@@ -45,7 +45,7 @@
             top: 0;
             background-color: #e9e9e7;
             width: 40px;
-            background-image: url(assets/svg/arrow-prev.svg);
+            background-image: url(/agrozWp/wp-content/themes/agroz/assets/svg/arrow-prev.svg);
         }
 
         .testimonial {
