@@ -205,7 +205,10 @@
             width: 100%;
             margin: 0;
         }
-
+        .where-buy-card {
+            margin-bottom: 6em;
+            margin-right: 1.625em;
+        }
         @media (max-width: 1199px) {
             .veggie--icon {
                 display: none;
