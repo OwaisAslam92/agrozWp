@@ -93,3 +93,4 @@ if ( ! function_exists( 'agroz_setup' ) ) {
 add_action( 'after_setup_theme', 'agroz_setup' );
 // include Option page
 include(dirname(__FILE__) . '\includes\option-page.php');
+include(dirname(__FILE__) . '\includes\google-map.php');
